@@ -19,7 +19,7 @@ These are the steps to generate meshes to be used with the drake-designer, gazeb
     * Include UVs
     * Triangulate Faces
     * Deselect all other options
-2. Copy the texture in materials/textures
+2. Copy the texture in ```materials/textures```
 3. Copy the [convertOBJ.py](https://github.com/openhumanoids/val_description/blob/develop/model/meshes/convertOBJ.py) script into ```meshes/<body_part_subfolder>``` and run it from there
 
     ```
