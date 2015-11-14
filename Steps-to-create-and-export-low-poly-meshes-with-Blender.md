@@ -4,6 +4,7 @@ These are the steps to generate meshes to be used with the drake-designer, gazeb
 * Don't change model position, orientation and scale if using provided CAD model
 * In order for the mesh to be oriented and displayed correctly in SCS, reset scale and rotation value (Ctrl+A) and make normals consistent (Ctrl+N in edit mode) in Blender before exporting dae.
 * Textures in Drake-designer support alpha channel, it's useful to create complex holes in the mesh without modelling them.
+* Normals can be used to control surface smoothness. In Blender this can be controlled by setting an autosmooth of 180 degrees and make the desired edges sharp in edit mode.
 * Alpha channel doesn't seem to be supported in SCS and transparent pixels get the colour of the background stored in the png file. A suitable colour would be a ligh gray (e.g. RGB: 160,160,160). To store the background colour using gimp:
     * pick the desired colour for the background
     * in the png export options select save background colour and deselect save colour values from transparent pixels.
