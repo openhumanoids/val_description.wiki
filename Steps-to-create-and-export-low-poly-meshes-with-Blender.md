@@ -7,7 +7,7 @@ These are the steps to generate meshes to be used with the drake-designer, gazeb
     * pick the desired colour for the background
     * in the png export options select save background colour and deselect save colour values from transparent pixels.
 * Ambient colour affect SCS rendering. The best result I've found is to apply the texture to both the colour and the ambient channels before exporting the dae.
-* Position and orientation for dae meshes might need to be tweaked in sub-object mode in Blender.
+* Position and orientation for dae meshes might need to be adjusted in sub-object mode in Blender.
 
 ## Suggested folder structure
 * ```blender_meshes/<body_part_subfolder>``` for blend mesh files
