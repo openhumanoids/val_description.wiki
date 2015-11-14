@@ -2,12 +2,12 @@ These are the steps to generate meshes to be used with the drake-designer, gazeb
 
 ## Tips for models and textures
 * Don't change model position, orientation and scale if using provided CAD model
+* In order for the mesh to be oriented and display correctly in SCS reset scale and rotation value (Ctrl+A) and make normals consistent (Ctrl+N in edit mode) in Blender before exporting dae.
 * Textures in Drake-designer support alpha channel, it's useful to create complex holes in the mesh without modelling them.
 * Alpha channel doesn't seem to be supported in SCS and transparent pixels get the colour of the background stored in the png file. A suitable colour would be a ligh gray (e.g. RGB: 160,160,160). To store the background colour using gimp:
     * pick the desired colour for the background
     * in the png export options select save background colour and deselect save colour values from transparent pixels.
 * Ambient colour affect SCS rendering. The best result I've found is to apply the texture to both the colour and the ambient channels before exporting the dae.
-* Position and orientation for dae meshes might need to be adjusted in sub-object mode in Blender.
 
 ## Suggested folder structure
 * ```blender_meshes/<body_part_subfolder>``` for blend mesh files
