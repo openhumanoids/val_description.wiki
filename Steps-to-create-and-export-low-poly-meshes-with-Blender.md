@@ -37,7 +37,7 @@ These are the steps to generate meshes to be used with the drake-designer, gazeb
     * Only selected UV map
     * Include UV textures
     * Include material textures
-    * Copy (this copy the texture in the mesh folder and it is necessary to store relative paths to texture files in the dae)
+    * Copy (this copies the texture in the mesh folder and it is necessary to store relative paths to texture files in the dae)
     * Triangulate
 2. Copy both the dae and the png file in the SCS mesh folder (for Valkyrie ```<workspace folder>/ValkyrieHardwareDrivers/bin/models/val_description/model/meshes/legs```)
 
