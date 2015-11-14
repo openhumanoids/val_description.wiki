@@ -9,8 +9,7 @@ These are the steps to generate meshes to be used with the drake-designer, gazeb
 
 ## Suggested folder structure
 * ```blender_meshes/<body_part_subfolder>``` for blend mesh files
-* ```meshes/<body_part_subfolder>``` for obj, dae and vtp mesh files
-* ```materials/textures``` for png texture files
+* ```meshes/<body_part_subfolder>``` for obj, dae and vtp mesh files and png texture files
 
 ## Export for Drake-designer
 1. Export the mesh in obj format from Blender into ```meshes/<body_part_subfolder>``` with the following options:
@@ -22,14 +21,14 @@ These are the steps to generate meshes to be used with the drake-designer, gazeb
     * Include UVs
     * Triangulate Faces
     * Deselect all other options
-2. Copy the texture in ```materials/textures```
+2. Copy the texture in the same folder
 3. Copy the [convertOBJ.py](https://github.com/openhumanoids/val_description/blob/develop/model/meshes/convertOBJ.py) script into ```meshes/<body_part_subfolder>``` and run it from there
 
     ```
-    python convertOBJ.py <mesh.obj> ../../materials/textures/<texture.png>
+    python convertOBJ.py <mesh.obj> <texture.png>
     ```
     It will create a mesh.vtp file in the meshes folder
-4. Copy both obj and vtp files into ```<model_folder (e.g. val_description)>/model/meshes/<body_part_subfolder>``` and the texture file into ```<model_folder (e.g. val_description)>/model/materials/textures```
+4. Copy obj ,vtp and png files into ```<model_folder (e.g. val_description)>/model/meshes/<body_part_subfolder>```
 
 
 
